@@ -1,6 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.31（versionCode 112），包名 `com.muse.huapu.rootcheck`。
+版本 v10.32（versionCode 113），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.32.apk，MD5 `21787714d83587af3183d1ecd63964c5`。
+
+## v10.32
+- 环境下载国内镜像自动换源：镜像优先、一个源超时自动换下一个，GitHub 直连最后。
+- 断点续传：已下分片保留、取消也保留，点下载接着下，不从头来。
+- 签名补 v1：v1+v2+v3 全有，手表等旧安装器不再解析软件包报错。
 
 ## v10.31
 - 代码编辑器文字看得清了：浅色卡片上代码改深色高对比，语法高亮换浅底配色，折叠行提示深紫字加浅紫底。文件内容和折叠保存还原不变。
