@@ -1,91 +1,69 @@
-![HuaPu root](banner.png)
+# HuaPu工具 — Android Studio 源码工程
+
+版本 v10.22（versionCode 103），包名 `com.muse.huapu.rootcheck`。
+
+## 打开方式
+Android Studio 打开本目录（HuaPu工具），等 Gradle 同步完即可运行。
+需要 JDK 17、Android SDK Platform 34、Build-Tools 34。
+
+## 结构
+- `app/src/main/java/com/muse/huapu/rootcheck/` 全部 Java 源码（纯原生 Java，无 WebView 页面）
+- `app/src/main/AndroidManifest.xml`
+- `app/src/main/res/` 图标资源
+- `app/src/main/assets/usr.zip` 内置工具环境（Python/curl/git/adb 等，首次打开自动解压，约 58MB）
+- `app/libs/` Shizuku API 13.1.5 本地 jar（及原始 aar）
+- `tools/make_usr.py` 工具环境打包脚本
+- `STATE.md` 版本演进记录
+
+## 依赖
+- Shizuku API 13.1.5：`dev.rikka.shizuku:api` / `provider`（本地 jar 已附，也可换 Maven 坐标，见 app/build.gradle 注释）
+- 无 AndroidX、无其他第三方库，纯 Java + Android SDK
+
+## 注意
+- `targetSdk 28` 是故意保留的：Android 10+ 禁止高 target 应用从数据目录执行二进制，
+  内置工具环境需要它（与 Termux 本身一致）。不要随手改高。
+- 包里不含签名 keystore 和密码。自己打包时在 Android Studio 里新建签名；
+  新签名装不上旧版覆盖（签名不同），需先卸载旧版。
+- 原工程用手工链 aapt2+javac+d8 构建，本 Gradle 工程以 v3.8 为基础，v4.0 增加原生三框架模块适配，v5.0 增加超级用户中心入口与设备应用清单。
 
 
-# HuaPu root
+## v4.0 模块系统
+- 新增 `FrameworkModuleManager`：通过 `su -c` 分别调用 Magisk `magisk --install-module`、KernelSU `ksud module install`、APatch `apd module install`。
+- 原生模块列表读取 `/data/adb/modules/*/module.prop`，显示启用、停用和待重启卸载状态。
+- 启停/卸载分别走各框架命令；Magisk 使用其标准 `disable` / `remove` 标记文件。
+- 保留旧版 HuaPu 私有 Shell 模块，独立展示，避免误称为 Magisk/KernelSU/APatch 原生模块。
+- 原生模块安装需要 Root 管理器弹窗授权；未知 ZIP 可能造成启动故障，安装前应备份。
+- APatch 本次适配的是 AndroidPatch Module（APM）ZIP；KernelPatch Module（KPM）是不同类型，不包含在 APM 列表/安装流程中。
 
 
-**安卓 Root 检测 · OTG 双手机刷机 · 终端工具箱**
+## v5.0 超级用户中心
 
+- 首页新增「超级用户中心」入口。
+- 显示已安装的 Magisk、KernelSU、KernelSU Next、APatch 管理器版本，并可打开对应官方管理器。
+- 可检查 HuaPu 自身的 `su -c id` 结果；检测结果只代表 HuaPu 自身授权。
+- 展示本机第三方应用名称、包名和 UID，点击可进入 Android 系统应用信息页。
+- 不读取或修改框架私有授权数据库，不伪造其他应用的 Root 授权状态。
+- Magisk 31.1、KernelSU、APatch 的第三方授权控制目前仍由各自官方管理器负责；HuaPu 当前不具备替代官方管理器的签名/JNI/内核接口。
+## 打赏支持
 
-真检测、真跑命令、如实给结论。不做空壳，不假成功：查不到就写未知，刷不了就说清原因。
+工具不易，觉得有用就支持一下吧 ❤️
+微信 / 支付宝扫码都可以，金额随意。收款码在 App 首页「打赏支持」里。
 
+## 仓库说明
 
-| 主页 | 机型列表 | 终端 |
-| --- | --- | --- |
-| ![主页](home.jpg) | ![机型列表](models.jpg) | ![终端](terminal.jpg) |
+- 源码仓库：https://github.com/qwz385/huapu-tools
+- 内置工具环境 `app/src/main/assets/usr.zip`（约 58MB）超过 GitHub 单文件限制，未放进仓库；APK 成品里有，源码构建前需自行放回该文件（打包脚本 `tools/make_usr.py`）。
 
+## v10.20 内置 HuaPu AI 本地小模型
+- 主页「智能」分组新增 HuaPu AI 入口：本地小模型离线聊天，权重 `app/src/main/assets/model.bin`（约 103 万参数）内置在软件里，不用下载、不用联网、不用填 Key。
+- 只支持本地小模型；连接熊大/外部模型/操控等模式不进 root 版。算式真计算，没学过的如实说没学会。
 
-| 一键检测 | Root 教程 |
-| --- | --- |
-| ![一键检测](detect.jpg) | ![Root 教程](tutorial.jpg) |
+## v10.21 本地模型不乱答 + 方程真解
+- 内置小模型加已教问题门控（assets/qa.tsv 352 条）：没学过的问题如实说没学会，不再乱生成；已教问题保准。
+- 一元一次方程真解（如 2x+3=7 → x=2），算式日期不误算、除零有提示。
 
-
-## 下载
-
-
-- 安装包（APK）和完整源码包都在 [Releases](https://github.com/qwz385/huapu-root/releases) 下载，装最新版即可。
-- App 打开会自动检查更新，首页也有「检查更新」，检测到新版可直接下载安装包。
-- 仓库根目录的 `HuaPu-root-vX.Y-source-nolibs.zip` 是源码包（不含约 58MB 的内置工具环境，完整包在 Release 里）。
-
-
-## 近期新功能
-
-- **v10.21 内置 HuaPu AI 本地小模型（不乱答+方程真解）**：内置 HuaPu AI 本地小模型离线真推理不用下载；没学过如实说不乱答；算式真计算、一元一次方程真解；同签名覆盖，工具不用重下。
-- **v10.19 更新检测提速+加速能连即建隧道**：更新检测提速；加速能连即建隧道；VPN 互斥提示；导入山水云配置；节点源扩容、超时剔除。
-- **v10.18 ChatGPT完整包分三卷直下自动拼回校验分包安装**：三卷直下，自动拼回校验，分包安装。
--  **v10.17 ChatGPT官方完整包进AI专区+分包安装**：ChatGPT 官方完整包进 AI专区、支持分包安装；图标重开不闪字母；VPN 隧道状态；排行榜真实档位。
-- **v10.16 AI专区 Claude 官方真包直下**：AI专区新增 Claude 官方真包直接下载；商店搜 claude 置顶，点开即可下官方包。
-- **v10.15 加速开关常驻+性能提升页**：加速开关常驻、可打开游戏，VPN 授权先行；性能提升页三模式/WiFi/触控；公告编号排版；Gemini 深查修 6 个 bug。
-- **v10.14 图标竞速+加速器自动换线**：图标多镜像竞速提速；排行榜真实下载量（修0下载）；搜索真包置顶；加速器最稳最快、实时测速，超1000ms自动换线。
-- **v10.13 加速器测速提速**：两段快测、渐进显示，好节点提前可用；缓存秒开。
-- **v10.12 游戏加速器（迅游式）**：游戏库、点游戏开专属加速页、一键加速；线路按地区选择，实时延迟曲线；只支持游戏；节点池扩容、自动更新；测速分段显示。
-
-## 功能
-
-
-### 状态检测（真检测）
-- 真跑 `su -c id` 判断有没有 Root，不靠猜。
-- 检测 Magisk / KernelSU / APatch 管理器、Bootloader 锁状态、SELinux、内核版本、机型指纹。
-- 首页状态卡：已 Root 显示「工作中」，未 Root 如实写原因（比如荣耀/华为没给官方解锁通道，锁着就刷不进东西，别信收费一键 Root）。
-- 设备信息 9 项，查不到的如实写未知。
-
-
-### 超级用户中心 + 三框架模块管理
-- Magisk / KernelSU / APatch 三框架原生模块管理（经 su 调用各自 CLI）。
-- 超级用户中心：应用清单、检测自身 su、跳转框架授权管理；不读改框架授权数据库、不伪造授权状态。
-- 内置精选 shell 模块市场：去广告私人 DNS、动画加速、改 DPI、清理缓存、保活、强制深色，一键安装真跑脚本；可导入 zip 模块包（路径安全校验、20MB 上限）。
-- 说明：shell 模块改不了系统分区，不等于 Magisk 模块。
-
-
-### shell 提权（不用装 Shizuku）
-- 仿照 Shizuku 做自有 shell 服务：无线调试配对后，经 `app_process` 以 shell uid=2000 启动服务，App 内执行命令。
-- 一键授权（pm grant 常用权限）、应用列表逐项开关运行时权限。
-- 授权名单持久化，对外提供 Binder 服务接口，未授权拒绝。
-- 说明：shell 不是真 Root，刷不了机；重启后服务要重新启动。
-
-
-### 终端（内置完整工具环境）
-- 内置 Python 3.14 + pip、curl、wget、git、openssh、jq、nano、vim、busybox、bash、coreutils、htop、make、sqlite3、tmux 等 400+ 命令，首次打开自动解压。
-- 输 `python3` 进真 REPL；pip 可装纯 Python 包。
-- 终端 shell 模式：服务未运行时自动启动后执行命令。
-- 说明：pkg/apt 绑 Termux 目录签名跑不了；依赖原生库的包（如 Scrapling）没有安卓 arm64 wheel，pip 装不了。
-
-
-### OTG 双手机刷机 / 救砖（没电脑也能弄）
-- 一台手机当操作机，OTG / 双头 Type-C 线连另一台手机的 Fastboot，真刷 boot / init_boot；未解锁拒绝刷。
-- 自动备份：经 ADB 把朋友手机 DCIM / Pictures / Download 拉到本机，逐文件校验、断点续备、失败清单；Fastboot 状态读不到照片会如实提示先救砖。
-- 救砖顺序：记录原槽 → 换另一槽试开机 → 失败切回原槽 → `fastboot boot` 临时试启动验证镜像 → 能开机才只刷原槽。不清数据、不回锁 Bootloader、只用对应机型的包。
-- 机型列表 140+ 条、多个品牌，自动 Root 向导真跑命令，教程含 OTG 双手机章节。
-
-
-### 其他
-- 首页「打赏支持」：微信 / 支付宝收款码。
-- 首页 GitHub 图标入口，点开跳本仓库。
-- 检查更新：打开自动检测 + 手动检查，有新版直接下载。
-
-
-## 说明与边界
-
-
-- 本工具不提供内核漏洞，不能给锁 Bootloader 且无官方解锁通道的机型变出 Root；能做的是真检测、真刷（已解锁时）、真跑命令。
-- 
+## v10.22 改名 HuaPu工具 + 悬浮翻译 + 自动连点器
+- 软件正式改名「HuaPu工具」（原 HuaPu root）：桌面名、主页、通知、GitHub 仓库（huapu-tools）、官网全改名；包名和同签名不变，覆盖升级，工具环境不用重下。图标换粉花+扳手。
+- 🌐 悬浮翻译：主页「工具」打开悬浮球，拖到边上贴边；点球展开玻璃面板，点「读屏翻译」才读当前屏幕主要文字、自动识别语言翻译（英/日/韩/法/德/西/俄/阿拉伯等 14 种目标语言），也可粘贴/输入翻译。只在点按时翻译，不后台乱译；原文译文对照，失败如实报错。
+- ◎ 自动连点器：主页「工具」打开，选间隔（100/200/500/1000ms 或自定义）和次数（无限/指定），把 ◎ 标记拖到位置，点「开始连点」才点；暂停立刻停，锁屏/切回本软件自动暂停，最快 50ms 防卡死。和悬浮翻译可同时开。
+- 原生玻璃观感：软件本来就是纯原生 Java，这版加 Material 涟漪、页面切换动画、状态栏配色；卡片/悬浮面板半透明毛玻璃+高光描边，安卓 12+ 真背景模糊，低版本半透明渐变模拟。
