@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.32（versionCode 113），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.32.apk，MD5 `21787714d83587af3183d1ecd63964c5`。
+版本 v10.33（versionCode 114），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.33.apk，MD5 `6e0ef3cde0c382985282942494abc992`。
+
+## v10.33
+- 更新和环境下载提速：下载前并行测速，自动选最快源（官网/镜像哪个快用哪个）。
+- 源变慢自动换下一个接着下（断点续传），进度显示速度和剩余时间。
+- 环境分片并行按网速自适应（弱网 2 路、好网 3-4 路）。
 
 ## v10.32
 - 环境下载国内镜像自动换源：镜像优先、一个源超时自动换下一个，GitHub 直连最后。
