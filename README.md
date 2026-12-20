@@ -1,6 +1,21 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.22（versionCode 103），包名 `com.muse.huapu.rootcheck`。
+版本 v10.29（versionCode 110），包名 `com.muse.huapu.rootcheck`。
+
+## v10.29
+- 截屏翻译超时修复：最新帧缓存，静止页面也能截到，自动重试、授权失效自动重新拉弹窗。
+
+## v10.28
+- 悬浮翻译加「选区翻译」：拖框只译一块（可拖动/拉角微调、显示尺寸）；译好显示译文盖在截图原位置的大图，可双指缩放、保存到相册、分享、复制译文；全屏截屏翻译同样出盖图。云端识别无坐标时只显示对照列表并明说。
+- 游戏加速器节点源 5 个扩到 15 个公开免费源（SS 订阅 + SOCKS5/HTTP 列表，标来源），抓到上万个候选，真测速筛选能连的留、超时的剔；加速页显示节点数量、类型与地区构成。
+- 退出游戏自动关 VPN：只放行选中游戏，退出约 1 分钟后自动关闭加速并通知（需使用情况访问；没开检测不到，页面明说，手动开关常驻）。
+- 关闭悬浮球/连点后读屏无障碍自动关闭不常驻（护盾无障碍分开，不误关），翻译页显示读屏开/关状态。
+
+## v10.27
+- 终端恢复原样黑底绿字（全屏按钮/输入框/输出区深色实心），玻璃主题不碰终端。
+- 悬浮翻译面板加厚毛玻璃（背景只隐约透，文字看得清）；没授权截屏时点「截屏翻译」直接拉起系统授权弹窗，识别中有状态、超时/失败在面板显示原因。
+- 自动连点器修点不了：运行中标记穿透点击（不再挡住注入的点击），特权注入失败自动切无障碍备用；连点页新增「测试点击」自检（真点屏幕中心并显示结果/报错）和去超级用户中心开启特权服务入口。
+- 含 v10.24 闪电型拼接开屏与 v10.23 浅色原生主题、HP 皇冠图标。
 
 ## 打开方式
 Android Studio 打开本目录（HuaPu工具），等 Gradle 同步完即可运行。
@@ -11,13 +26,13 @@ Android Studio 打开本目录（HuaPu工具），等 Gradle 同步完即可运�
 - `app/src/main/AndroidManifest.xml`
 - `app/src/main/res/` 图标资源
 - `app/src/main/assets/usr.zip` 内置工具环境（Python/curl/git/adb 等，首次打开自动解压，约 58MB）
-- `app/libs/` Shizuku API 13.1.5 本地 jar（及原始 aar）
+- `app/libs/` Shizuku API 13.1.5 本地 jar；`app/libs/mlkit/` ML Kit 端侧 OCR（bundled 模型，arm64）
 - `tools/make_usr.py` 工具环境打包脚本
 - `STATE.md` 版本演进记录
 
 ## 依赖
 - Shizuku API 13.1.5：`dev.rikka.shizuku:api` / `provider`（本地 jar 已附，也可换 Maven 坐标，见 app/build.gradle 注释）
-- 无 AndroidX、无其他第三方库，纯 Java + Android SDK
+- ML Kit 文字识别 bundled（Latin+中文）及 AndroidX 基础库，本地 jar 已附
 
 ## 注意
 - `targetSdk 28` 是故意保留的：Android 10+ 禁止高 target 应用从数据目录执行二进制，
