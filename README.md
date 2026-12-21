@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.33（versionCode 114），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.33.apk，MD5 `6e0ef3cde0c382985282942494abc992`。
+版本 v10.34（versionCode 115），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.34.apk，MD5 `37e15d2097d74c486151e9b6a8aa7568`。
+
+## v10.34
+- 商店 Claude/ChatGPT 换新版官方完整包：Claude 1.261218.19（完整分包，不再是缺 split 的 base 包）、ChatGPT 1.2026.349（安卓 10+ 就能装），都分 2 卷下载拼回校验后软件内分包安装。
+- 修手表（安卓 9 小屏）打开闪退：页面改打开哪页建哪页，不再一打开全建 35 页；小屏/低内存跳过开屏；32 位设备截屏翻译自动走云端识别，不再碰本机识别崩掉。
+- 内置 HuaPu AI 小模型更新到已教 630 条。
 
 ## v10.33
 - 更新和环境下载提速：下载前并行测速，自动选最快源（官网/镜像哪个快用哪个）。
