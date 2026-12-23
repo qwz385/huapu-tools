@@ -1,7 +1,13 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.34（versionCode 115），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.34.apk，MD5 `37e15d2097d74c486151e9b6a8aa7568`。
+版本 v10.36，包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.36.apk，下载 https://github.com/qwz385/huapu-tools/releases/tag/v10.36
+
+## v10.36
+- 商店打开更快：拆掉全局忙碌锁，已安装状态一次查清，图标异步加载，首屏先显示 24 行，更新检测延后 3 秒，不再弹「正在忙，等一下」。
+- 商店交互改顺手：点应用行进入软件介绍详情页（图标、截图、来源/版本/大小、简介可翻译、下载/打开/卸载），只有右边「打开」按钮才直接启动、「下载」按钮才下载。
+- 系统版本不够的应用直接标注，不再点了才报错。
+- 覆盖升级不用重下工具环境，环境标记未改。
 
 ## v10.34
 - 商店 Claude/ChatGPT 换新版官方完整包：Claude 1.261218.19（完整分包，不再是缺 split 的 base 包）、ChatGPT 1.2026.349（安卓 10+ 就能装），都分 2 卷下载拼回校验后软件内分包安装。
