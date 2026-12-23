@@ -1,7 +1,15 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.36，包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.36.apk，下载 https://github.com/qwz385/huapu-tools/releases/tag/v10.36
+版本 v10.40，包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.40.apk，下载 https://github.com/qwz385/huapu-tools/releases/tag/v10.40
+
+## v10.40
+- 删掉游戏加速器（应用防火墙 VPN 保留）。
+- 工具环境下载加 SHA-256 校验，已装好的不用重下；覆盖升级，工具环境不用重下。
+- 护盾真检测无障碍/设备管理器/读通知/VPN，输入法不再被当成前台，告警更醒目，救援悬浮按钮真能用。
+- OTG 刷机链防卡死防误报，朋友手机槽位/机型对不上强制停。
+- 新功能：分区备份与恢复、payload/OTA 解包、ADB 台与 logcat、整机 Debloat、Magisk 模块生态、A/B 槽位、Root 文件浏览器、属性调校、APK 批量导出、本地 APK/XAPK 安装器、应用数据备份恢复、自动化脚本、桌面小组件。
+- 自更新验签名防换包，源码包补全能构建；版本号不再写死、保存位置显示实际目录。
 
 ## v10.36
 - 商店打开更快：拆掉全局忙碌锁，已安装状态一次查清，图标异步加载，首屏先显示 24 行，更新检测延后 3 秒，不再弹「正在忙，等一下」。
