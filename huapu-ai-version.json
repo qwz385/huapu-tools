@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
+  "versionCode": 35,
+  "versionName": "4.4",
   "apkUrl": "https://huapuroot.us.ci/HuaPu-AI.apk",
-  "notes": "花圃小模型每日训练：已教话题630→768条，省会/天文/人体/化学新知识，换问法更准"
+  "notes": "花圃小模型每日训练：已教话题768→931条，世界地理/物理/生物/科技新知识"
 }
