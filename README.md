@@ -3,7 +3,7 @@
 版本 v10.50，包名 `com.muse.huapu.rootcheck`。
 APK：HuaPu-gongju_v10.50.apk（MD5：88abc39e5c9a5bdaa698a4111029bd9f）。
 源码（不含 libs）：HuaPu-gongju-v10.50-source-nolibs.zip。
-官网：https://huapu.cn/ ，Release：https://github.com/qwz385/huapu-tools/releases/tag/v10.50
+官网：https://huapuroot.us.ci/ ，Release：https://github.com/qwz385/huapu-tools/releases/tag/v10.50
 
 ## v10.50
 - 真 PTY 终端。
