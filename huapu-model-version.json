@@ -1,0 +1,13 @@
+{
+  "modelVersion": 36,
+  "versionName": "4.5",
+  "topics": 1093,
+  "params": 1226357,
+  "modelUrl": "https://huapuroot.us.ci/huapu-model.bin",
+  "modelMd5": "367c9615ca4105e32476528c173d6b03",
+  "modelSize": 4912060,
+  "qaUrl": "https://huapuroot.us.ci/huapu-model-qa.tsv",
+  "qaMd5": "67b30476394d48285f71ee918611a594",
+  "qaSize": 66631,
+  "notes": "花圃小模型 v4.5：已教1093条，含刷机/fastboot知识"
+}
