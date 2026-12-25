@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.56（versionCode 137），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.56.apk（MD5 见 Release 说明）。
+版本 v10.57（versionCode 138），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.57.apk（MD5 见 Release 说明）。
+
+## v10.57
+- 模拟格机音乐改自己添加：选择页外面就能分别添加普通音乐/新年音乐（显示已选文件名、可清除），进里面自动播选好的；里面也可点「选音乐」换。选好持久保存，普通/新年各自记各自的。
+- 内置合成音乐已删掉：没添加就不播、提示添加。包内无任何音乐文件，可同步 GitHub/官网。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.56
 - 上传版：模拟格机两首背景音乐换成本地合成（普通电子鼓机风、新年喜庆五声音阶），不带抖音原音频，可同步 GitHub/官网。
