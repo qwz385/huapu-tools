@@ -1,7 +1,15 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.58（versionCode 139），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.58.apk（MD5 见 Release 说明）。
+版本 v10.79.5（versionCode 165），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.5.apk（MD5 见 Release 说明）。
+
+## v10.79.5
+- 原始人五子棋：先选难度再开局，写实原始人坐对面会动、从地上棋盒拿子落子，输了说「老叟戏顽童」（音量跟随、静音不出声）。
+- 原始人台球：中式八球/斯诺克三档，真 3D 赛场，拉力/加塞/角度/辅助线/非目标球标叉，规则按 WPA/WPBSA 核实版。台球场景复用自 somphol/snooker-3d（MIT License，Copyright (c) somphol）。
+- 安全护盾：VirusTotal 云查（自填免费 Key、只传哈希）、root 增强护盾（没 root 普通版照常用）。
+- 网页转应用：网址/HTML/ZIP 本机离线真打包独立 APK，应用名/图标/开屏/能力/密钥可设置。
+- 文件格式工坊：格式转换原创重设计。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.58
 - 模拟格机里面顶部去掉「换音乐」和「清除选择」：普通页、新年页里面只留「← 返回」和「静音」；外面选择页添加/清除音乐保留，换音乐也在外面。
