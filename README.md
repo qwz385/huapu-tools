@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.33（versionCode 193），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.33.apk（MD5 见 Release 说明）。
+版本 v10.79.34（versionCode 194），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.34.apk（MD5 见 Release 说明）。
+
+## v10.79.34
+- 精简更新弹窗：套话过滤不显示；已是最新时不再贴整段更新说明，只留版本与按钮。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.79.33
 - 其他机型适配后续：小米/MIUI 保活引导卡（自启动管理直达、后台弹出界面/悬浮窗、省电策略无限制，荣耀卡保留）；32 位机工具环境下载门禁（aarch64 包跑不了直接拦下不下 409MB，其他工具照常用）；折叠屏开合不重建丢页（configChanges 补全+当前页保存恢复）；悬浮窗旋转/折叠钳回屏内（帧率拖动也钳位，翻译球/面板、连点标记/控制条同）。
