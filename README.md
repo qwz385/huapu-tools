@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.34（versionCode 194），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.34.apk（MD5 见 Release 说明）。
+版本 v10.79.35（versionCode 195），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.35.apk（MD5 见 Release 说明）。
+
+## v10.79.35
+- 检查更新弹窗加公告：已是最新显示「本版更新重点」（从发布说明挑条目，最多6条；挑不出用内置重点兜底），有新版本时也只显示更新重点（最多8条），套话/MD5/声明不显示。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.79.34
 - 精简更新弹窗：套话过滤不显示；已是最新时不再贴整段更新说明，只留版本与按钮。
