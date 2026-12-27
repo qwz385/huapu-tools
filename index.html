@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HuaPu工具 — 手机刷机与终端工具箱</title>
 <link rel="icon" type="image/png" href="icon.png">
-<meta name="description" content="HuaPu工具 v10.79.17：分身助手（可改名、拆分包整套克隆、系统应用可试、安装后自动删残留包）、原始人五子棋与台球、VirusTotal 云查、root 增强护盾、网页转应用真打包、文件格式工坊、PTY终端、AI接口、线刷中心、悬浮翻译、自动连点器、内置 HuaPu AI 本地小模型、应用商店、应用防火墙、安全护盾。纯原生 Java。">
+<meta name="description" content="HuaPu工具 v10.79.30：自动打开无线调试、安全护盾接ADB、SIM卡信息与掩埋、OTG检测对面手机与卡顿方案、电池健康/刷新率锁定/通知历史、分身助手、子夜守夜人、原始人五子棋台球、网页转应用、PTY终端、线刷中心、安全护盾。纯原生 Java。">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b1220;color:#e8eef7;line-height:1.6}
@@ -35,8 +35,12 @@
   <img class="logo" src="icon.png" alt="HuaPu工具 图标">
   <h1>HuaPu工具</h1>
   <p class="tag">手机刷机与终端工具箱：原始人五子棋台球、云查护盾、网页转应用、PTY终端</p>
-  <span class="ver">最新版 v10.79.17 · 安装包约 21 MB（分身助手、子夜守夜人、悬浮帧率、原始人五子棋台球）</span>
-  <a class="dl" href="https://github.com/qwz385/huapu-tools/releases/download/v10.79.17/HuaPu-gongju_v10.79.17.apk">下载 HuaPu工具 v10.79.17<small>Android 安装包 · 工具在软件里面下载 · MD5 9b131bf411fc45496c8c13aca3902ad5</small></a>
+  <span class="ver">最新版 v10.79.30 · 安装包约 21 MB（自动无线调试、SIM掩埋、OTG检测、分身助手、子夜守夜人）</span>
+  <a class="dl" href="https://github.com/qwz385/huapu-tools/releases/download/v10.79.30/HuaPu-gongju_v10.79.30.apk">下载 HuaPu工具 v10.79.30<small>Android 安装包 · 工具在软件里面下载 · MD5 c687c4383d8d62b6e0f84e72450ed8e7</small></a>
   <a class="gh" href="https://github.com/qwz385/huapu-tools">在 GitHub 查看源码与更新</a>
 </header>
-<main> <h2>v10.79.17 分身助手</h2> <div class="grid"> <div class="card"><b>分身助手</b><p>选应用本机重打包改包名重签名生成独立分身双开，无 root；做分身可自定义名字，做好也能改名（数据保留）；拆分包整套克隆、系统应用可试、大包可做，安装成功/失败后临时包自动删不占空间。参考 BlackBox/NewBlackbox 产品形态（Apache License 2.0）并在软件内声明，自研重打包实现。</p></div> <div class="card"><b>原始人五子棋</b><p>先选难度再开局，写实原始人坐对面会动，从地上棋盒拿子落子。</p></div> <div class="card"><b>原始人台球</b><p>中式八球/斯诺克三档，真 3D 赛场，拉力、加塞、辅助线、非目标球标叉。台球场景复用自 somphol/snooker-3d（MIT License，Copyright (c) somphol）。</p></div> <div class="card"><b>云查与 root 增强护盾</b><p>VirusTotal 云查填自己的免费 Key 只传哈希；有 root 护盾更强，没 root 普通版照常用。</p></div> <div class="card"><b>网页转应用</b><p>网址/HTML/ZIP 本机离线真打包成独立 APK，图标开屏能力密钥可设置。</p></div> <div class="card"><b>文件格式工坊</b><p>格式转换原创重设计，批量转换保留。</p></div> <div class="card"><b>覆盖升级</b><p>环境标记 .huapu-env-v5 不变，覆盖升级工具不用重下。APK MD5：9b131bf411fc45496c8c13aca3902ad5</p></div> </div>
+<main> <h2>v10.79.30 新功能</h2> <div class="grid"> <div class="card"><b>自动打开无线调试</b><p>配对一次后点一下自动开，重启不丢；安全护盾也能走 ADB 强杀冻结。</p></div> <div class="card"><b>SIM 卡信息与掩埋</b><p>双卡详情信号网络，号码打码；双卡分别掩埋/还原、重启自动恢复。参考 SIM Air（ken-0819，Apache-2.0）做法，未复用代码。</p></div> <div class="card"><b>OTG 检测对面手机</b><p>插线识别 Fastboot/ADB/Recovery/EDL 给救机建议，卡顿检测方案确认后执行。参考 LeafFlasher（Apache-2.0），未复用代码。</p></div> <div class="card"><b>电池/刷新率/通知/卡顿</b><p>电池健康真读、刷新率锁定回读确认、通知历史只存本机打码、卡顿检测单独入口。</p></div> <div class="card"><b>分身助手</b><p>本机重打包双开、可改名、拆分包整套克隆。参考 BlackBox/NewBlackbox（Apache-2.0）形态，自研实现。</p></div> <div class="card"><b>原始人五子棋台球</b><p>写实原始人对弈；中式八球/斯诺克真 3D。台球场景复用 somphol/snooker-3d（MIT）。</p></div> <div class="card"><b>覆盖升级</b><p>环境标记 .huapu-env-v5 不变，工具不用重下。APK MD5：c687c4383d8d62b6e0f84e72450ed8e7</p></div> </div>
+</main>
+<footer>HuaPu工具 · <a href="https://github.com/qwz385/huapu-tools">GitHub</a></footer>
+</body>
+</html>
