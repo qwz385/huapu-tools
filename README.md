@@ -1,7 +1,23 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.13（versionCode 173），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.13.apk（MD5 见 Release 说明）。
+版本 v10.79.16（versionCode 176），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.16.apk（MD5 见 Release 说明）。
+
+## v10.79.16
+
+- 分身助手修 INSTALL_FAILED_CONFLICTING_PROVIDER：禁用状态 provider 以前没被收集、authority 漏改；现直接扫 Manifest 全部 provider/permission/meta-data，authority 无条件挂分身包名（同前缀/异前缀/多 authority 分号/content:// 引用/resources.arsc 里的 @string 值全改）。
+- 分身页能力标签改两行不再挤压变形；状态条默认显示就绪文字，不再是空黑条。
+- 下载后自动删残留安装包：分身临时包安装成功/失败/取消后自动删并清旧残留；商店包清分卷/断点/分包缓存，取消安装的包 7 天过期自动清，启动扫残留（暂停续传与等确认的除外），清理开关不再被误清。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
+
+## v10.79.15
+
+- 分身助手尽量都能分身：拆分包整套克隆会话安装、sharedUserId 改独立、系统应用可试、大包放宽到 2.5GB（查剩余空间）、异前缀 Provider/权限改名防冲突、进程名改名、重复条目去重、STORED .so 页对齐、自研 v2 签名不再压 targetSdk、安装失败给具体原因+解决办法；页面科技感深空渐变头图+能力标签+应用图标+终端状态条。
+
+## v10.79.14
+- 新增分身助手（工具栏）：选已安装应用，本机重打包改包名/authority/自定义权限并重签名，独立安装双开，可打开/删除，无 root。拆分 APK、系统应用、sharedUserId 应用如实拒绝；带签名校验/加固的应用分身后可能打不开，已在页面写明。
+- 开源声明（模仿了要声明）：参考 GitHub 开源分身方案产品形态——BlackBox（作者 FBlackBox 团队，Copyright 2022 BlackBox，Apache License 2.0，https://github.com/FBlackBox/BlackBox）、NewBlackbox（作者 ALEX5402，Apache License 2.0，https://github.com/ALEX5402/NewBlackbox）。VirtualApp（asLody，公开代码停更、现行版需商业授权）、MultiApp（WaxMoon，AGPL-3.0、已停维）、SandHook（asLody 等，只支持到 Android 11）均未复用代码。本功能为 HuaPu 自研重打包实现，未整入虚拟引擎代码，软件内分身助手页同样明示。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.79.13（每日深查 bug 修复）
 - 子夜守夜人：异常刚刷出的鬼脸只吓人不绑定（静物不再被鬼脸砸监控、移动异常按原时限）、低理智鬼脸不再白送上报数/图鉴溢出、鬼脸时暂停不再锁死界面、长按定时器不再误报、撑到 5 点立即天亮。
