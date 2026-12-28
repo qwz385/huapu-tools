@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.55（versionCode 215），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.55.apk。
+版本 v10.79.56（versionCode 216），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.56.apk。
+
+## v10.79.56
+- OTG 页新增常驻「USB 传文件」：ADB 模式可发送文件到对面 /sdcard/Download/、查看对面 Download 并拉取到本机 Download/HuaPuOTG（双向都显示真实进度、完成校验字节数，APK 发送后可确认安装）；shell 区也能传文件（shell 列对面目录、按路径拉取、选文件发送）。MTP/文件传输模式不用开 USB 调试也能双向传：发送走 MTP sendObjectInfo/sendObject 并回查对面文件大小，接收列对面 Download/根目录点选拉取并校验大小。其他模式（网络共享/Fastboot/只充电等）如实说明为什么传不了和怎么切换，不放假按钮。
+- 环境标记 .huapu-env-v5 不变，工具不用重下。
 
 ## v10.79.55
 - OTG 小米6 2717:ff80 识别修复：这其实是小米 USB 网络共享（RNDIS，接口 E0/01/03+0A/00/00），不是 ADB，旧页面显示未知 USB 设备且没有 shell 入口。现在识别为网络共享并给出关共享→开 USB 调试→选文件传输/仅充电→重插的顺序；真 ADB 模式下 OTG 页新增执行 shell（填命令）和选安装包/文件 push 到对方 /sdcard/Download/（APK 可确认后 pm install -r 直接装），点按钮先弹本机 USB 权限、对面弹调试授权。网络共享模式不放假 shell 按钮。
