@@ -1,8 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
 
-版本 v10.79.88，包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.88.apk。
+版本 v10.79.89，包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.89.apk。
+
+## v10.79.89
+- 时代广场双指独立：滑动视野不带偏摇杆。
+- 下载 HuaPu-gongju_v10.79.89.apk 安装即可；时代广场游戏包 v2 不重传，仍在 v10.79.88 Release。 
 
 ## v10.79.88
 - 时代广场 v2：游戏包 huapu-game-timessquare-v2.zip 随 v10.79.88 Release 提供。
