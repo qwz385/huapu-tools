@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.75，包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.75.apk。
+版本 v10.79.78，包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.78.apk。
+
+## v10.79.78
+- 下载防卡，后台下载；下载页标签图标、清明按钮。
+- 每日深查修复下载 / 护盾 / 防火墙 / 商店 / OTG / 分身 / 多游戏 bug。
+- 覆盖升级后 shell 重新配对一次；游戏包仍在 v10.79.75 Release。
 
 ## v10.79.75
 - 大游戏改按需下载包，安装包瘦身至约 21MB；游戏包下载一次本地留存，不重复下载，多线程加速 + 断点续传。
