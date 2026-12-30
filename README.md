@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.78，包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.78.apk。
+版本 v10.79.79，包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.79.apk。
+
+## v10.79.79
+- 416 下载自愈；下载官方源优先。
+- 桃花源清明按钮；迪迦复查 8 条修复。
+- 游戏包仍在 v10.79.75 Release。
 
 ## v10.79.78
 - 下载防卡，后台下载；下载页标签图标、清明按钮。
