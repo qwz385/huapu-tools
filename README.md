@@ -1,8 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
 
-版本 v10.79.89，包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.89.apk。
+版本 v10.79.90，包名 `com.mushuapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.90.apk。
+
+## v10.79.90
+- SIM 掩埋荣耀修复; Shizuku 已授权直接启动。
+- 下载 HuaPu-gongju_v10.79.90.apk 安装即可; 官网 https://huapuroot.us.ci。
 
 ## v10.79.89
 - 时代广场双指独立：滑动视野不带偏摇杆。
