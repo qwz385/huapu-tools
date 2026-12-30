@@ -1,8 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
 
-版本 v10.79.92（versionCode 252），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.92.apk。
+版本 v10.79.93（versionCode 253），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.93.apk。
+
+## v10.79.93
+- 小米6适配再修：全部游戏包转更老浏览器语法、普通脚本与兼容层（桃花源记除外），安卓8以上旧包不用重下，小米6重下新包；启动失败出中文重试。11个新游戏包随本版 Release。
+- 下载 HuaPu-gongju_v10.79.93.apk 安装即可；官网 https://huapuroot.us.ci。
 
 ## v10.79.92
 - 小米6蓝屏修复：全部游戏包转老浏览器语法（桃花源记除外），安卓8以上旧包不用重下，小米6重下新包；启动失败出中文重试。僵尸不降画质只优化性能。11个新游戏包随本版 Release。
