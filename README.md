@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.102（versionCode 262），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.102.apk。
+版本 v10.79.103（versionCode 263），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.103.apk。
+
+## v10.79.103
+- 新增「木筏逃生」：原作 stefanrows《Rising Tide》（MIT）原代码整份嵌入下载包（约0.3MB，点下载才下、下完离线、升级不重下；上传时游戏包随 Release 一起传），海岛每晚涨潮缩小、30 天内收集造斧砍树做绳造木筏装货出发，中文界面触控摇杆按钮，MIT 许可证随包保留，three.js 本地打包离线。
+- 修复荡绳都市真机进游戏报「The scene could not load」：原作要用 Web Worker 和 fetch 加载场景数据，file:// 来源被 WebView 拦（无头复现 Worker SecurityError）。改走本地 https 拦截供包（同僵尸城市做法），不联网、原代码不动，已下载的游戏包不用重下、不用传新包。
 
 ## v10.79.102
 - 移除《卤蛋：山河风云》：卤蛋改独立软件，工具内主页行/搜索/action/游戏包引用一并去掉。
