@@ -1,7 +1,10 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.103（versionCode 263），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.103.apk。
+版本 v10.79.104（versionCode 264），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.104.apk。
+
+## v10.79.104
+- 木筏逃生全中文（天数/制作/石斧/绳子/材料/消息/结局英文残留全换）、HUD 重排按钮不压面板生命条、开始前不显示摇杆按钮；换专属图标（木筏+海岛棕榈+涨潮海浪）；顺查全部游戏图标其余均专属。木筏包升 v2 随本版 Release 传，已下载自动更新。
 
 ## v10.79.103
 - 新增「木筏逃生」：原作 stefanrows《Rising Tide》（MIT）原代码整份嵌入下载包（约0.3MB，点下载才下、下完离线、升级不重下；上传时游戏包随 Release 一起传），海岛每晚涨潮缩小、30 天内收集造斧砍树做绳造木筏装货出发，中文界面触控摇杆按钮，MIT 许可证随包保留，three.js 本地打包离线。
