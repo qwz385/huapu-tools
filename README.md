@@ -1,7 +1,10 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.104（versionCode 264），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.104.apk。
+版本 v10.79.105（versionCode 265），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.105.apk。
+
+## v10.79.105
+- 木筏逃生开始按钮修复：点开始后立即消失，只开始前显示，死亡/胜利变「再来一局」。木筏包升 v3 随本版 Release，已下载自动更新。
 
 ## v10.79.104
 - 木筏逃生全中文（天数/制作/石斧/绳子/材料/消息/结局英文残留全换）、HUD 重排按钮不压面板生命条、开始前不显示摇杆按钮；换专属图标（木筏+海岛棕榈+涨潮海浪）；顺查全部游戏图标其余均专属。木筏包升 v2 随本版 Release 传，已下载自动更新。
