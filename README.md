@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.109（versionCode 269），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.109.apk。
+版本 v10.79.110（versionCode 270），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.110.apk。
+
+## v10.79.110
+- 「深圳深城纪」游戏包改分卷下载：整包拆成三卷（huapu-game-shenchengji-v2.part1/.part2/.part3）随本版 Release，点下载自动下三卷拼好校验，修复 .109 整包没传上点下载下不了；已装好深城纪的不用重下。
+- 「便利店夜班」「最后一部电梯」按钮改小、半透明并移到左上，不再压住原版语言选择和游戏列表；页面广告已拦截。
 
 ## v10.79.109
 - 新增「水墨山水」：原作 Flowith《OpenShanshui · 墨落成山》原代码整份打包嵌入下载包（约34MB，点下载才下、下完离线、升级不重下；游戏包 huapu-game-shanshui-v1.zip 随本版 Release），MIT许可证随包，飞过云海570座画山，四画风洇开，可自由飞行；原配乐不在MIT内已去掉。中文触屏、横屏全屏、返回与玩法说明按钮，专属图标。
