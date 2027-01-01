@@ -1,7 +1,12 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.110（versionCode 270），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.110.apk。
+版本 v10.79.111（versionCode 271），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.111.apk。
+
+## v10.79.111
+- 「深圳深城纪」游戏包改三卷下载（huapu-game-shenchengji-v2.part1/.part2/.part3）随本版 Release，点下载自动下三卷拼好校验；已装好深城纪的不用重下，坏一卷只重下那一卷。
+- 「便利店夜班」「最后一部电梯」按钮不挡原版控件，页面广告拦截改准不误伤游戏资源，说明里写明广告会被拦截。
+- 「水墨山水」游戏包 v2（huapu-game-shanshui-v2.zip）随本版 Release，已下载自动更新；「梵高开车」上下按钮在左边，内置直接玩。
 
 ## v10.79.110
 - 「深圳深城纪」游戏包改分卷下载：整包拆成三卷（huapu-game-shenchengji-v2.part1/.part2/.part3）随本版 Release，点下载自动下三卷拼好校验，修复 .109 整包没传上点下载下不了；已装好深城纪的不用重下。
