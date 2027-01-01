@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.114（versionCode 274），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.114.apk。
+版本 v10.79.115（versionCode 275），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.115.apk。
+
+## v10.79.115
+- 「深圳深城纪」联网版触屏修复：.114 触屏层定义了却没注入，摇杆和按钮没接上；现页面载入后注入（只对深城纪，便利店/电梯不加），跳转后自动重注入、防重复叠加。
+- 水墨山水包 v2、梵高开车包 v2 随本版 Release 重新提供，已下载的不用重下。
 
 ## v10.79.114
 - 「深圳深城纪」改联网入口：不再下载179MB游戏包，点开直接联网打开作者官方在线版（shenchengji.gtasz.workers.dev），带触屏摇杆和飞行/互动/上下车/视角/地图按钮，横屏全屏，崩溃自动重开，广告拦截。旧版已下载的深城纪包自动清理。要联网，载入慢多等一会儿，手机可能卡。
