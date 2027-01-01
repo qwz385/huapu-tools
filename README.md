@@ -1,7 +1,11 @@
 # HuaPu工具 — Android Studio 源码工程
 
-版本 v10.79.116（versionCode 276），包名 `com.muse.huapu.rootcheck`。
-APK：HuaPu-gongju_v10.79.116.apk。
+版本 v10.79.117（versionCode 277），包名 `com.muse.huapu.rootcheck`。
+APK：HuaPu-gongju_v10.79.117.apk。
+
+## v10.79.117
+- 旧深城纪包清理安全修复：清理根目录本身是软链时不再递归删链接目标，只删链接；断链残留也能清掉，清理完成以目录列表为准。
+- 水墨山水包 v2、梵高开车包 v2 随本版 Release 重新提供，已下载的不用重下。
 
 ## v10.79.116
 - 「深圳深城纪」已删除：游戏栏入口移除，旧版下载的游戏包打开软件自动清理（只删该包目录，软链不跟随）。便利店夜班、最后一部电梯联网入口保留。
